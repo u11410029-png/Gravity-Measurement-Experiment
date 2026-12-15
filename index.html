@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>重力探勘實驗｜實地手記</title>
+<meta name="description" content="2026.12.02 相對重力儀實地觀測手記：Scintrex CG-6 的操作方法、觀測流程、15 站次 75 筆讀值與閉合檢查。">
+<meta name="theme-color" content="#f2e8d5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="重力探勘實驗｜實地手記">
+<meta property="og:description" content="把課本上的知識，帶到現場。CG-6 相對重力儀的實地操作紀錄與數據整理。">
+<meta property="og:image" content="assets/img/gravimeter.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23f2e8d5'/%3E%3Ctext x='50' y='74' font-size='64' text-anchor='middle' fill='%239c6b4c' font-family='Georgia,serif' font-style='italic'%3Eg%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=LXGW+WenKai+TC:wght@300;400;700&family=Ma+Shan+Zheng&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
+<nav class="site-nav" id="site-nav" aria-label="頁面導覽">
+  <a class="nav-brand" href="#top"><b>g</b><span>重力探勘手記</span></a>
+  <div class="nav-links">
+    <a href="#principle"><i>01</i>原理</a>
+    <a href="#instrument"><i>02</i>儀器</a>
+    <a href="#method"><i>03</i>方法</a>
+    <a href="#process"><i>04</i>過程</a>
+    <a href="#data"><i>05</i>數據</a>
+    <a href="#reflection"><i>06</i>心得</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-contours" id="hero-contours" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="kicker">FIELD NOTES · GEOPHYSICS · 2026.12.02</p>
+    <div class="hero-title">
+      <h1>重力探勘實驗</h1>
+      <svg class="underline" viewBox="0 0 460 22" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M4 13C70 5 129 19 196 11S336 3 456 12"/>
+      </svg>
+    </div>
+    <p class="hero-sub">相對重力儀 · 實地手記</p>
+    <p class="hero-lead">把課本上的知識，帶到現場。</p>
+
+    <ul class="hero-meta">
+      <li><span>儀器</span>Scintrex CG-6 #145</li>
+      <li><span>測站</span>15 站次</li>
+      <li><span>讀值</span>75 筆</li>
+      <li><span>時間</span>01:53 – 03:27</li>
+    </ul>
+
+    <a class="scroll-cue" href="#intro">
+      <span>往下翻</span>
+      <svg viewBox="0 0 24 34" aria-hidden="true"><path d="M12 2v26M4 21l8 9 8-9"/></svg>
+    </a>
+  </div>
+  <div class="stamp" aria-hidden="true">地球物理通論<br>作業十一</div>
+  <div class="hero-note" aria-hidden="true">GRAVITY<br>SURVEY<br><b>12 / 02</b></div>
+</header>
+
+<main>
+  <!-- 00 -->
+  <section id="intro" class="section intro">
+    <div class="wrap">
+      <p class="eyebrow"><span>00</span> 寫在前面</p>
+      <h2 class="section-title">這次的實驗</h2>
+
+      <div class="note-card ruled reveal">
+        <p>這次實地重力探勘實驗實際操作了相對重力儀，也了解到絕對重力儀與相對重力儀的差別和基本原理。我覺得這一次的實驗操作起來比上次折射波的實驗簡單很多，老師有說是因為全都數位化了。</p>
+        <p>儀器會自己記時間、自己補償傾斜，讀值直接顯示在螢幕上；但「量得準不準」還是得靠人——選點、整平、重複觀測、回到基準點閉合，一個步驟都不能省。</p>
+        <p>這份手記把當天的紀錄整理成原理、儀器、方法、過程與數據幾個部分。原始手寫紀錄完整放在數據區，數位表格只是為了方便閱讀與畫圖。</p>
+        <span class="note-pin" aria-hidden="true"></span>
+      </div>
+
+      <div class="stats reveal" aria-label="觀測摘要">
+        <div class="stat">
+          <span class="stat-num" data-count="15">15</span><span class="stat-unit">站次</span>
+          <p>從 0 號出發，26 號後回到 0 號</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="75">75</span><span class="stat-unit">筆</span>
+          <p>每站 5 次讀值，間隔 30 秒</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="93.7" data-decimals="1">93.7</span><span class="stat-unit">分鐘</span>
+          <p>01:53:43 → 03:27:22</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="0.0022" data-decimals="4" data-prefix="+">+0.0022</span><span class="stat-unit">mGal</span>
+          <p>回到基準點的閉合差</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 -->
+  <section id="principle" class="section">
+    <div class="wrap">
+      <p class="eyebrow"><span>01</span> PRINCIPLE</p>
+      <h2 class="section-title">重力，為什麼值得測？</h2>
+      <p class="lead">地表重力大約是 9.8 m/s²，換成重力單位是 980 Gal。探勘關心的不是這個大數，而是它在空間裡的微小起伏——常常只有百萬分之一（mGal）到十億分之一（µGal）。</p>
+
+      <div class="two-col">
+        <article class="card formula-card reveal">
+          <span class="card-label">牛頓萬有引力</span>
+          <div class="formula">g <span class="eq">=</span> <span class="frac"><span>G · M</span><span>r<sup>2</sup></span></span></div>
+          <dl class="formula-legend">
+            <div><dt>G</dt><dd>重力常數 6.674 × 10<sup>−11</sup> m³·kg<sup>−1</sup>·s<sup>−2</sup></dd></div>
+            <div><dt>M</dt><dd>地球質量</dd></div>
+            <div><dt>r</dt><dd>到地心的距離</dd></div>
+          </dl>
+          <p class="aside">r 只要改變一點點，g 就會跟著變——這就是重力探勘的起點。</p>
+        </article>
+
+        <article class="card unit-card reveal">
+          <span class="card-label">單位換算</span>
+          <ul class="units">
+            <li><b>1 Gal</b><span>1 cm/s² = 10<sup>−2</sup> m/s²</span></li>
+            <li><b>1 mGal</b><span>10<sup>−3</sup> Gal = 10<sup>−5</sup> m/s²</span></li>
+            <li><b>1 µGal</b><span>10<sup>−3</sup> mGal = 10<sup>−8</sup> m/s²</span></li>
+          </ul>
+          <p class="aside">CG-6 的讀值解析度是 0.001 mGal（1 µGal），大約是地表重力的十億分之一，也差不多等於把儀器升高 3 毫米。</p>
+        </article>
+      </div>
+
+      <h3 class="sub-title">g 為什麼會變？</h3>
+      <div class="four-col">
+        <article class="mini-card reveal">
+          <span class="mini-icon" aria-hidden="true">①</span>
+          <h4>緯度</h4>
+          <p>離心力與地球扁率，讓赤道到極區的重力差約 5,000 mGal。</p>
+        </article>
+        <article class="mini-card reveal">
+          <span class="mini-icon" aria-hidden="true">②</span>
+          <h4>高程</h4>
+          <p>每上升 1 公尺，重力約減少 0.3086 mGal（自由空氣梯度）。</p>
+        </article>
+        <article class="mini-card reveal">
+          <span class="mini-icon" aria-hidden="true">③</span>
+          <h4>地下密度</h4>
+          <p>礦體、空洞、地下水、斷層與岩層界面，都會讓局部重力微微改變。</p>
+        </article>
+        <article class="mini-card reveal">
+          <span class="mini-icon" aria-hidden="true">④</span>
+          <h4>潮汐</h4>
+          <p>日月引力造成地球形變，觀測期間重力會有 0.1–0.3 mGal 的週期變化。</p>
+        </article>
+      </div>
+
+      <p class="bridge">所以野外測到的 g，是這些效應疊加後的結果。探勘的工作，就是把不要的效應一項一項扣掉，留下想看的那一小塊——也就是<mark>重力異常</mark>。</p>
+
+      <h3 class="sub-title">兩種儀器，兩種問法</h3>
+      <div class="compare">
+        <article class="compare-card reveal">
+          <span class="compare-tag">ABSOLUTE</span>
+          <h4>絕對重力儀</h4>
+          <p>直接量出這一點的 g 值。讓質量塊在真空管裡自由落下（或上拋），用雷射干涉與原子鐘量測加速度。</p>
+          <ul>
+            <li>精度可達 µGal 等級</li>
+            <li>設備大、造價高、觀測慢</li>
+            <li>用來建立國家重力基準網、校正相對重力儀</li>
+          </ul>
+        </article>
+        <article class="compare-card is-right reveal">
+          <span class="compare-tag">RELATIVE</span>
+          <h4>相對重力儀</h4>
+          <p>量的不是「這裡的 g 是多少」，而是「這一點比上一點重多少」。彈簧受重力伸長，靜電回饋把它拉回平衡位置。</p>
+          <ul>
+            <li>讀值解析度 0.001 mGal</li>
+            <li>輕便、快速，野外探勘的主力</li>
+            <li>需要基準點，還要處理儀器漂移</li>
+          </ul>
+          <span class="hand-note">← 這次用的就是這一種</span>
+        </article>
+      </div>
+
+      <div class="qa reveal">
+        <details name="qa" open>
+          <summary>為什麼野外幾乎都用相對重力儀？</summary>
+          <p>探勘要的是「兩點之間差多少」，不是「這裡的 g 是多少」。相對儀輕、快、解析度高；只要測線接上已知絕對重力的基準點，就能把相對差值換成絕對值。絕對儀則用來建立那些基準點。</p>
+        </details>
+        <details name="qa">
+          <summary>儀器都數位化了，還需要閉合迴路嗎？</summary>
+          <p>需要。數位化只保證讀值被正確記錄，不保證儀器沒有漂移、腳架沒有下沉。回到原點再測一次，是最便宜也最直接的品質檢查。</p>
+        </details>
+        <details name="qa">
+          <summary>0.001 mGal 到底有多小？</summary>
+          <p>1 µGal ≈ 10<sup>−8</sup> m/s²，約是地表重力的十億分之一；換成高程，大約等於把儀器升高 3 毫米。所以連「腳座有沒有踩穩」都會反映在讀值裡。</p>
+        </details>
+        <details name="qa">
+          <summary>這次的數據可以直接算重力異常嗎？</summary>
+          <p>只能看相對變化。要算重力異常，還需要每個測站的高程、地形、潮汐與儀器校正資料；這次的觀測是「相對重力測量」的練習，重點在流程與品質控制。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="instrument" class="section tinted">
+    <div class="wrap">
+      <p class="eyebrow"><span>02</span> INSTRUMENT</p>
+      <h2 class="section-title">Scintrex CG-6 Autograv</h2>
+      <p class="lead">當天使用的是編號 145 的 CG-6，加拿大 Scintrex 製造的相對重力儀。它把石英彈簧、靜電回饋與數位控制裝進一個可以單人搬運的箱子裡，面板上只有幾顆按鍵，螢幕會直接顯示重力值、時間與狀態。</p>
+
+      <div class="instrument">
+        <figure class="instrument-figure reveal">
+          <div class="instrument-photo" id="instrument-photo">
+            <img src="assets/img/gravimeter.jpg" width="1200" height="1600" alt="Scintrex CG-6 相對重力儀架設在礫石地面上，藍色面板朝上，三支金屬腳座撐住機身。" loading="lazy">
+            <button class="pin" style="--x:68%;--y:7%" data-part="handle" aria-label="提把" aria-pressed="false"><span>1</span></button>
+            <button class="pin" style="--x:45%;--y:21%" data-part="screen" aria-label="顯示螢幕" aria-pressed="false"><span>2</span></button>
+            <button class="pin" style="--x:27%;--y:31%" data-part="keys" aria-label="操作按鍵" aria-pressed="false"><span>3</span></button>
+            <button class="pin" style="--x:47%;--y:86%" data-part="legs" aria-label="三個腳座" aria-pressed="false"><span>4</span></button>
+            <button class="pin" style="--x:62%;--y:32%" data-part="serial" aria-label="儀器序號 145" aria-pressed="false"><span>5</span></button>
+            <button class="pin" style="--x:40%;--y:55%" data-part="core" aria-label="感測核心" aria-pressed="false"><span>6</span></button>
+          </div>
+          <figcaption>CG-6 #145，架設在礫石步道上。點圓點看各部功能。</figcaption>
+        </figure>
+
+        <div class="parts" id="parts">
+          <article class="part" data-part="handle">
+            <span class="part-num">1</span>
+            <div><h4>提把</h4><p>搬運時握住；測量時務必放下，避免手的力量或震動傳進感測器。</p></div>
+          </article>
+          <article class="part" data-part="screen">
+            <span class="part-num">2</span>
+            <div><h4>顯示螢幕</h4><p>顯示即時重力值、測站資訊、電量與 GPS 狀態；背光在陽光下仍然可讀。</p></div>
+          </article>
+          <article class="part" data-part="keys">
+            <span class="part-num">3</span>
+            <div><h4>操作按鍵</h4><p>F1、F2 對應螢幕下方的功能，方向鍵移動游標；設定測站與開始測量都靠這幾顆。</p></div>
+          </article>
+          <article class="part" data-part="legs">
+            <span class="part-num">4</span>
+            <div><h4>三個腳座</h4><p>轉動腳座上的螺紋調整高度，讓機身水平；腳尖要落在堅實地面，避免礫石滑動。</p></div>
+          </article>
+          <article class="part" data-part="serial">
+            <span class="part-num">5</span>
+            <div><h4>序號 145</h4><p>儀器編號，紀錄時要一併抄下來，方便日後追溯校正與維修紀錄。</p></div>
+          </article>
+          <article class="part" data-part="core">
+            <span class="part-num">6</span>
+            <div><h4>感測核心（機身內）</h4><p>熔融石英彈簧支撐質量塊，靜電回饋把它拉回平衡位置；回饋電壓就是重力的量度。</p></div>
+          </article>
+        </div>
+      </div>
+
+      <ul class="spec-row" aria-label="儀器規格">
+        <li><span>型式</span>相對重力儀</li>
+        <li><span>感測</span>靜電回饋・石英彈簧</li>
+        <li><span>解析度</span>0.001 mGal</li>
+        <li><span>原廠重複性</span>&lt; 0.005 mGal</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section id="method" class="section">
+    <div class="wrap">
+      <p class="eyebrow"><span>03</span> METHOD</p>
+      <h2 class="section-title">怎麼把「重力差」量好？</h2>
+      <p class="lead">這次的觀測很單純：以 0 號站為基準，沿步道每 2 號設一站，測到 26 號後沿原路回到 0 號再測一次。每一站連續讀 5 次，間隔 30 秒。</p>
+
+      <div class="traverse-card reveal">
+        <div class="traverse-head">
+          <span class="card-label">觀測設計 · 閉合迴路</span>
+          <span class="traverse-legend"><i class="dot-fill"></i>測站 <i class="dot-hollow"></i>回到基準點</span>
+        </div>
+        <div class="traverse" id="traverse" aria-label="測線示意圖：0 號站出發，依序 2 到 26 號站，再回到 0 號站"></div>
+        <p class="figure-note">測線示意圖，非實際比例。點任一個測站，可以跳到下方的數位觀測簿。<span class="traverse-hint">（可左右滑動）</span></p>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-card reveal">
+          <span class="m-tag">A</span>
+          <h3>單站代表值</h3>
+          <p class="mini-formula">ḡ = (g<sub>1</sub> + g<sub>2</sub> + … + g<sub>5</sub>) / 5</p>
+          <p>同一站連讀 5 次再取平均，把單次讀值的隨機誤差壓低。每次間隔 30 秒，讓讀值有相同的穩定時間。</p>
+        </article>
+        <article class="method-card reveal">
+          <span class="m-tag">B</span>
+          <h3>閉合差</h3>
+          <p class="mini-formula">Δ = ḡ(0′) − ḡ(0)</p>
+          <p>出發與回到基準點的差值。它同時包含儀器漂移、潮汐與觀測誤差，是判斷這條測線「可不可用」的第一道檢查。</p>
+        </article>
+        <article class="method-card reveal">
+          <span class="m-tag">C</span>
+          <h3>漂移率（參考）</h3>
+          <p class="mini-formula">k = Δ / Δt</p>
+          <p>這次 Δ = +0.0022 mGal、Δt = 93.7 分鐘，換算約 0.023 µGal/min。數值很小，且單站離散就有 10 µGal，所以只當品質指標，沒有正式做漂移改正。</p>
+        </article>
+        <article class="method-card reveal">
+          <span class="m-tag">D</span>
+          <h3>重力異常（概念）</h3>
+          <p class="mini-formula"><span>Δg = g<sub>obs</sub> − g<sub>ref</sub></span> <span>+ 0.3086h</span> <span>− 0.0419ρh</span> <span>+ 改正項</span></p>
+          <p>把觀測值扣掉參考重力，再加上自由空氣、布蓋、地形、潮汐與漂移改正。這次沒有高程與地形資料，所以只呈現相對變化。</p>
+        </article>
+      </div>
+
+      <div class="quality reveal">
+        <h3 class="sub-title">野外品質控制，四個小動作</h3>
+        <ul class="check-list">
+          <li><b>同一點、同一高度</b>閉合時回到原來的位置，連腳座落點都盡量一致。</li>
+          <li><b>讀值時不碰儀器</b>手離開機身與腳架，等讀值穩定再記錄。</li>
+          <li><b>每筆都記時間</b>有時間才能檢查漂移與潮汐，也才能把資料排回正確順序。</li>
+          <li><b>當天核對紀錄</b>手寫表格容易漏行，回教室立刻檢查一次。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section id="process" class="section tinted">
+    <div class="wrap">
+      <p class="eyebrow"><span>04</span> PROCEDURE</p>
+      <h2 class="section-title">從架腳到收工</h2>
+      <p class="lead">01:53 到 03:27，總共 93.7 分鐘。扣掉走路與架設，每一站真正「讀值」的時間大約 2.5 分鐘。下面是當天的七個步驟。</p>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline-rail" aria-hidden="true"><span id="timeline-fill"></span></div>
+
+        <article class="step reveal">
+          <div class="step-node"><span>1</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>選點與佈線</h3><span class="step-time">01:53 之前</span></div>
+            <p>沿礫石步道選定 0–26 號測站，0 號當作基準點。避開樹根、鬆動石塊與人來人往的位置，讓三個腳座都能踩在穩定的地面上。</p>
+            <p class="tip"><b>小提醒</b>測站一旦決定，閉合時要回到「同一個點」，不是附近就好。</p>
+          </div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-node"><span>2</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>架設儀器</h3><span class="step-time">每站約 1 分鐘</span></div>
+            <p>從攜行箱取出儀器，三支腳座落在堅實地面，機身大致水平。腳尖不要踩在會滑動的礫石上，機身也盡量不要被陽光直曬。</p>
+            <p class="tip"><b>小提醒</b>儀器怕撞也怕曬；搬運時握住提把，放下後再鬆手。</p>
+          </div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-node"><span>3</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>整平與開機</h3><span class="step-time">每站 1–2 分鐘</span></div>
+            <p>轉動腳座調整高度，讓氣泡居中；開機暖機，確認電量、時間與 GPS 狀態。螢幕上的讀值穩定後再開始記錄。</p>
+            <p class="tip"><b>小提醒</b>CG-6 有自動傾斜補償，但「大致水平」還是得先做好，補償不是萬能。</p>
+          </div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-node"><span>4</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>單站測量</h3><span class="step-time">02:00 – 03:17</span></div>
+            <p>輸入測站編號，連續讀 5 次、間隔 30 秒，同時把重力值與時間抄進紀錄表。五個讀值之後取平均，當作這一站的代表值。</p>
+            <p class="tip"><b>小提醒</b>讀值時不要碰儀器、不要靠在腳架上，腳步也盡量放輕。</p>
+          </div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-node"><span>5</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>移站</h3><span class="step-time">每站間隔約 6 分鐘</span></div>
+            <p>鎖定、提起、步行到下一站；到站後重新架設、整平，再開始測量。當天 14 個測站的間隔大多落在 5–7 分鐘。</p>
+            <p class="tip"><b>小提醒</b>一次只移動一個測站，不要跳號，資料才對得起來。</p>
+          </div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-node"><span>6</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>回到基準點</h3><span class="step-time">03:25</span></div>
+            <p>測完 26 號站後，沿原路回到 0 號站再測一輪，得到 0′。比較兩次基準點的平均值，就是這條測線的閉合差。</p>
+            <p class="tip"><b>小提醒</b>閉合差是事後檢查，不是事後修改數據；差多少就記多少。</p>
+          </div>
+        </article>
+
+        <article class="step reveal">
+          <div class="step-node"><span>7</span></div>
+          <div class="step-body">
+            <div class="step-head"><h3>收工與整理</h3><span class="step-time">03:27 之後</span></div>
+            <p>關機、收納、檢查紀錄有沒有缺行；回教室匯出資料、算平均、畫出沿線的重力變化，再檢查一次閉合差。</p>
+            <p class="tip"><b>小提醒</b>當天紀錄當天整理，手寫字只有自己看得懂。</p>
+          </div>
+        </article>
+      </div>
+
+      <figure class="photo-card wide reveal">
+        <span class="tape" aria-hidden="true"></span>
+        <button class="photo-zoom" data-lightbox="field" aria-label="放大現場照片">
+          <img src="assets/img/field-setup.jpg" width="1600" height="1200" alt="CG-6 架設在礫石步道上，操作人員站在儀器旁邊，面板上顯示測量畫面。" loading="lazy">
+        </button>
+        <figcaption>架設完成的樣子：三個腳座撐住機身，面板朝上方便讀值。<span class="zoom-hint">點照片放大</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section id="data" class="section">
+    <div class="wrap">
+      <p class="eyebrow"><span>05</span> DATA</p>
+      <h2 class="section-title">手寫紀錄與 75 筆讀值</h2>
+      <p class="lead">下面是當天兩張手寫紀錄的原始照片（第 1 頁：0–18 號站；第 2 頁：20–26 號站與回到 0 號）。點圖可以放大；後半段把同樣的數據數位化，方便選站查看與畫圖。</p>
+
+      <div class="sheet-grid">
+        <figure class="sheet-card reveal">
+          <span class="tape" aria-hidden="true"></span>
+          <button class="sheet-zoom" data-lightbox="sheet-1" aria-label="放大第一頁手寫數據">
+            <img src="assets/img/data-sheet-1.jpg" width="960" height="1706" alt="第一頁手寫重力紀錄，包含 0 到 18 號測站，每站五筆重力值與時間。" loading="lazy">
+            <span class="zoom-badge">放大看 ↗</span>
+          </button>
+          <figcaption><b>第 1 頁</b>0 – 18 號站 · 01:53–02:52</figcaption>
+        </figure>
+        <figure class="sheet-card reveal">
+          <span class="tape" aria-hidden="true"></span>
+          <button class="sheet-zoom" data-lightbox="sheet-2" aria-label="放大第二頁手寫數據">
+            <img src="assets/img/data-sheet-2.jpg" width="960" height="1706" alt="第二頁手寫重力紀錄，包含 20 到 26 號測站，以及回到 0 號站的重複觀測。" loading="lazy">
+            <span class="zoom-badge">放大看 ↗</span>
+          </button>
+          <figcaption><b>第 2 頁</b>20 – 26 號站＋回到 0 號 · 02:57–03:27</figcaption>
+        </figure>
+      </div>
+
+      <div class="logbook reveal" id="logbook">
+        <div class="logbook-head">
+          <div>
+            <span class="card-label">DIGITAL LOGBOOK</span>
+            <h3>數位化觀測簿</h3>
+          </div>
+          <button class="btn" id="csv-btn" type="button">下載 CSV <span aria-hidden="true">↓</span></button>
+        </div>
+
+        <p class="data-note">依手寫紀錄謄錄，方便互動瀏覽與畫圖。手寫模糊的末位數字以最接近的讀值登錄；原始數據仍以照片為準。</p>
+
+        <div class="station-chips" id="station-chips" role="group" aria-label="選擇測站"></div>
+
+        <div class="logbook-grid">
+          <div class="station-detail" id="station-detail">
+            <div class="station-head">
+              <div>
+                <p class="station-kicker" id="detail-kicker">測站 0 · 基準點</p>
+                <p class="station-value"><strong id="detail-mean">2446.4790</strong><span>mGal</span></p>
+              </div>
+              <p class="station-meta" id="detail-meta">5 筆讀值 · 全距 0.0205 mGal · 01:53:43–01:55:43</p>
+            </div>
+            <div class="chart-wrap" id="detail-chart" aria-hidden="true"></div>
+            <div class="detail-table" id="detail-table"></div>
+          </div>
+
+          <div class="station-side">
+            <div class="chart-head">
+              <h4>各站平均重力值</h4>
+              <p>點圖上的點或上面的測站編號，都可以切換。</p>
+            </div>
+            <div class="chart-wrap overview" id="overview-chart"></div>
+            <p class="figure-note">虛線段是測完 26 號站後回到 0 號站；空心點是重複觀測的 0′。縱軸只顯示 2446.xxx 的後兩位。</p>
+          </div>
+        </div>
+
+        <div class="closure">
+          <div class="closure-item">
+            <span>出發 · 0 號</span>
+            <b>2446.4790</b>
+            <small>01:53–01:55</small>
+          </div>
+          <span class="closure-arrow" aria-hidden="true">→</span>
+          <div class="closure-item">
+            <span>回到 · 0′</span>
+            <b>2446.4812</b>
+            <small>03:25–03:27</small>
+          </div>
+          <span class="closure-arrow" aria-hidden="true">=</span>
+          <div class="closure-result">
+            <span>閉合差</span>
+            <b>+0.0022 <i>mGal</i></b>
+            <small>約 +2.2 µGal</small>
+          </div>
+        </div>
+
+        <div class="reading-notes">
+          <h4>讀數據 · 三個觀察</h4>
+          <ol>
+            <li><b>沿線一路下降。</b>2 號站到 26 號站，平均重力由 2446.4402 降到 2446.2976，累積約 0.143 mGal；若全部來自高程，大約只相當於 0.5 公尺的落差（自由空氣梯度 0.3086 mGal/m）。</li>
+            <li><b>基準點比較高。</b>0 號站比 2 號站高約 0.039 mGal，回到 0′ 仍維持在同一水準，代表基準點的重複觀測很穩定。</li>
+            <li><b>閉合很好。</b>0′ 與 0 的平均值只差 0.0022 mGal，比同一站 5 次讀值的平均全距（0.0108 mGal）還小。</li>
+          </ol>
+        </div>
+
+        <p class="quality-note"><b>資料品質小記｜</b>每站 5 次讀值的全距平均是 0.0108 mGal（10.8 µGal），最大是 16 號站的 0.0250 mGal，略大於原廠重複性規格（&lt; 0.005 mGal）。可能原因包括搬運後感測器尚未完全穩定、腳座在礫石上微幅下沉、風或腳步震動，以及手抄誤差。站與站之間的差異有時候只有 0.005 mGal，和單站內部的離散差不多，所以太細的起伏不宜過度解讀；但整條線累積下來的下降趨勢是明確的。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section id="reflection" class="section tinted">
+    <div class="wrap">
+      <p class="eyebrow"><span>06</span> REFLECTION</p>
+      <h2 class="section-title">這次的實驗心得</h2>
+
+      <article class="note-card ruled reflection reveal">
+        <p>這次實地重力探勘實驗實際操作了相對重力儀，也了解到絕對重力儀與相對重力儀的差別和基本原理。我覺得這一次的實驗操作起來比上次折射波的實驗簡單很多，老師有說是因為<mark>全都數位化了</mark>。</p>
+        <p>如果是以前的方法，可能測完之後還要自己計算水平重力異常和潮汐的影響等等，才可以得到比較正確的數據；但現在儀器內部已經修正過了，所以<mark>不需要這麼麻煩了</mark>。</p>
+        <p>也因為前幾次作業的關係，對重力異常有基本的認識了，這次操作實驗時<mark>更清楚在做什麼</mark>。總之，真的非常謝謝兩位老師讓我們有這個機會操作到這個實驗，是一次很特別的體驗。</p>
+        <p class="signature">— 2026.12.02，觀測結束後</p>
+      </article>
+
+      <blockquote class="quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        讓課堂上的概念，<br>變成親手操作過的經驗。
+      </blockquote>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-line" aria-hidden="true">
+      <svg viewBox="0 0 900 14" preserveAspectRatio="none"><path d="M0 7c36-6 60 5 98 0s62-6 100 0 62 6 100 0 62-6 100 0 62 6 100 0 62-6 100 0 62 6 100 0 62-6 102 0"/></svg>
+    </div>
+    <p class="footer-en">GRAVITY EXPLORATION · LEARNING THROUGH OBSERVATION</p>
+    <p class="footer-zh">地球物理通論 · 作業十一 · 2026.12.02</p>
+    <p class="footer-meta">資料來源：課堂實地觀測手寫紀錄｜儀器：Scintrex CG-6 #145｜本站為靜態頁面，無追蹤、無資料庫</p>
+    <a class="back-top" href="#top">回到頂端 <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+  <div class="lb-bar">
+    <span class="lb-title" id="lightbox-title">原始紀錄</span>
+    <div class="lb-actions">
+      <button type="button" class="lb-btn" id="lb-zoom" aria-pressed="false">放大</button>
+      <button type="button" class="lb-btn" id="lb-close" aria-label="關閉檢視">關閉 ✕</button>
+    </div>
+  </div>
+  <button type="button" class="lb-nav prev" id="lb-prev" aria-label="上一張">‹</button>
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  <button type="button" class="lb-nav next" id="lb-next" aria-label="下一張">›</button>
+  <p class="lb-cap" id="lb-cap"></p>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
